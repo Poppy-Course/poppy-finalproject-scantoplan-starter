@@ -1,0 +1,604 @@
+[
+ {
+  "a": "alyssum",
+  "b": "head-lettuce",
+  "tier": "green",
+  "reason": "Sweet alyssum near lettuce draws hoverflies, and their young eat aphids.",
+  "source": "https://www.ucdavis.edu/news/aphid-relief-sweet-alyssum"
+ },
+ {
+  "a": "alyssum",
+  "b": "pumpkin",
+  "tier": "green",
+  "reason": "A Florida study found sweet alyssum with squash brought more insects that eat aphids.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "alyssum",
+  "b": "summer-squash",
+  "tier": "green",
+  "reason": "A Florida study found sweet alyssum with squash brought more insects that eat aphids.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "alyssum",
+  "b": "winter-squash",
+  "tier": "green",
+  "reason": "A Florida study found sweet alyssum with squash brought more insects that eat aphids.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "basil",
+  "b": "tomato",
+  "tier": "green",
+  "reason": "Studies found basil near tomatoes meant fewer thrips, and it may help tomatoes grow. Flavor claims are not proven.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "borage",
+  "b": "strawberry",
+  "tier": "green",
+  "reason": "A UK garden study found strawberries beside borage gave about a third more fruit.",
+  "source": "https://doi.org/10.1111/een.12880"
+ },
+ {
+  "a": "broccoli",
+  "b": "nasturtium",
+  "tier": "green",
+  "reason": "In an Iowa study, thyme, onion and nasturtium near broccoli meant less cabbage worm damage.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "broccoli",
+  "b": "onion",
+  "tier": "green",
+  "reason": "In an Iowa study, thyme, onion and nasturtium near broccoli meant less cabbage worm damage.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "broccoli",
+  "b": "thyme",
+  "tier": "green",
+  "reason": "In an Iowa study, thyme, onion and nasturtium near broccoli meant less cabbage worm damage.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "brussels-sprouts",
+  "b": "sage",
+  "tier": "green",
+  "reason": "In a greenhouse study, sage and thyme meant fewer diamondback moths on Brussels sprouts.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "brussels-sprouts",
+  "b": "thyme",
+  "tier": "green",
+  "reason": "In a greenhouse study, sage and thyme meant fewer diamondback moths on Brussels sprouts.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "bunching-onion",
+  "b": "bush-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "bunching-onion",
+  "b": "lima-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "bunching-onion",
+  "b": "pole-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "bunching-onion",
+  "b": "snap-pea",
+  "tier": "red",
+  "reason": "An extension planting chart lists peas as a poor neighbor for the onion family, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "bush-bean",
+  "b": "chives",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "bush-bean",
+  "b": "garlic",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "bush-bean",
+  "b": "leek",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "bush-bean",
+  "b": "onion",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "bush-bean",
+  "b": "shallot",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "cabbage",
+  "b": "marigold",
+  "tier": "green",
+  "reason": "In a study, marigold, onion and nasturtium near cabbage meant fewer cabbage worms.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "cabbage",
+  "b": "nasturtium",
+  "tier": "green",
+  "reason": "In a study, marigold, onion and nasturtium near cabbage meant fewer cabbage worms.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "cabbage",
+  "b": "onion",
+  "tier": "green",
+  "reason": "In a study, marigold, onion and nasturtium near cabbage meant fewer cabbage worms.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "cantaloupe",
+  "b": "chayote",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "cantaloupe",
+  "b": "cucumber",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "cantaloupe",
+  "b": "pumpkin",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "cantaloupe",
+  "b": "summer-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "cantaloupe",
+  "b": "watermelon",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "cantaloupe",
+  "b": "winter-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "chayote",
+  "b": "cucumber",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "chayote",
+  "b": "pumpkin",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "chayote",
+  "b": "summer-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "chayote",
+  "b": "watermelon",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "chayote",
+  "b": "winter-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "chives",
+  "b": "lima-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "chives",
+  "b": "pole-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "chives",
+  "b": "snap-pea",
+  "tier": "red",
+  "reason": "An extension planting chart lists peas as a poor neighbor for the onion family, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "corn",
+  "b": "pole-bean",
+  "tier": "green",
+  "reason": "Three Sisters: corn holds up the beans, beans add nitrogen, squash covers the ground.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "corn",
+  "b": "pumpkin",
+  "tier": "green",
+  "reason": "Three Sisters: corn holds up the beans, beans add nitrogen, squash covers the ground.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "corn",
+  "b": "winter-squash",
+  "tier": "green",
+  "reason": "Three Sisters: corn holds up the beans, beans add nitrogen, squash covers the ground.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "cucumber",
+  "b": "pumpkin",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "cucumber",
+  "b": "summer-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "cucumber",
+  "b": "watermelon",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "cucumber",
+  "b": "winter-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "eggplant",
+  "b": "hot-pepper",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "eggplant",
+  "b": "potato",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "eggplant",
+  "b": "sweet-pepper",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "eggplant",
+  "b": "tomatillo",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "eggplant",
+  "b": "tomato",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "garlic",
+  "b": "lima-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "garlic",
+  "b": "pole-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "garlic",
+  "b": "snap-pea",
+  "tier": "red",
+  "reason": "An extension planting chart lists peas as a poor neighbor for the onion family, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "hot-pepper",
+  "b": "potato",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "hot-pepper",
+  "b": "sweet-pepper",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "hot-pepper",
+  "b": "tomatillo",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "hot-pepper",
+  "b": "tomato",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "leek",
+  "b": "lima-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "leek",
+  "b": "pole-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "leek",
+  "b": "snap-pea",
+  "tier": "red",
+  "reason": "An extension planting chart lists peas as a poor neighbor for the onion family, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "lima-bean",
+  "b": "onion",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "lima-bean",
+  "b": "shallot",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "marigold",
+  "b": "pumpkin",
+  "tier": "green",
+  "reason": "An Iowa study found marigolds beside squash meant less squash bug and cucumber beetle damage.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "marigold",
+  "b": "summer-squash",
+  "tier": "green",
+  "reason": "An Iowa study found marigolds beside squash meant less squash bug and cucumber beetle damage.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "marigold",
+  "b": "tomato",
+  "tier": "green",
+  "reason": "Studies found marigolds near tomatoes meant fewer thrips.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "marigold",
+  "b": "winter-squash",
+  "tier": "green",
+  "reason": "An Iowa study found marigolds beside squash meant less squash bug and cucumber beetle damage.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "nasturtium",
+  "b": "pumpkin",
+  "tier": "green",
+  "reason": "Research supports nasturtium beside squash: fewer squash bugs.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "nasturtium",
+  "b": "summer-squash",
+  "tier": "green",
+  "reason": "Research supports nasturtium beside squash: fewer squash bugs.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "nasturtium",
+  "b": "winter-squash",
+  "tier": "green",
+  "reason": "Research supports nasturtium beside squash: fewer squash bugs.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "onion",
+  "b": "pole-bean",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "onion",
+  "b": "snap-pea",
+  "tier": "red",
+  "reason": "An extension planting chart lists peas as a poor neighbor for the onion family, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "pole-bean",
+  "b": "pumpkin",
+  "tier": "green",
+  "reason": "Three Sisters: corn holds up the beans, beans add nitrogen, squash covers the ground.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "pole-bean",
+  "b": "shallot",
+  "tier": "red",
+  "reason": "Onion-family plants can stunt beans, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "pole-bean",
+  "b": "winter-squash",
+  "tier": "green",
+  "reason": "Three Sisters: corn holds up the beans, beans add nitrogen, squash covers the ground.",
+  "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens"
+ },
+ {
+  "a": "potato",
+  "b": "sweet-pepper",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "potato",
+  "b": "tomatillo",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "potato",
+  "b": "tomato",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "pumpkin",
+  "b": "summer-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "pumpkin",
+  "b": "watermelon",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "pumpkin",
+  "b": "winter-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "shallot",
+  "b": "snap-pea",
+  "tier": "red",
+  "reason": "An extension planting chart lists peas as a poor neighbor for the onion family, so keep them apart.",
+  "source": "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/companion-planting"
+ },
+ {
+  "a": "summer-squash",
+  "b": "watermelon",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "summer-squash",
+  "b": "winter-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "sweet-pepper",
+  "b": "tomatillo",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "sweet-pepper",
+  "b": "tomato",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "tomatillo",
+  "b": "tomato",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ },
+ {
+  "a": "watermelon",
+  "b": "winter-squash",
+  "tier": "red",
+  "reason": "Same plant family: they share diseases and pests, so give them space and move them each year.",
+  "source": "https://yardandgarden.extension.iastate.edu/how-to/crop-rotation-vegetable-garden"
+ }
+]

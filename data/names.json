@@ -1,0 +1,34 @@
+{
+  "Solanum lycopersicum": {
+    "id": "tomato",
+    "name": "Tomato"
+  },
+  "Ocimum basilicum": {
+    "id": "basil",
+    "name": "Basil"
+  },
+  "Allium cepa": {
+    "id": "onion",
+    "name": "Onion (bulb)"
+  },
+  "Phaseolus vulgaris": {
+    "id": "pole-bean",
+    "name": "Pole bean"
+  },
+  "Raphanus sativus": {
+    "id": "radish",
+    "name": "Radish"
+  },
+  "Fragaria x ananassa": {
+    "id": "strawberry",
+    "name": "Strawberry"
+  },
+  "Zea mays": {
+    "id": "corn",
+    "name": "Corn"
+  },
+  "Tropaeolum majus": {
+    "id": "nasturtium",
+    "name": "Nasturtium"
+  }
+}

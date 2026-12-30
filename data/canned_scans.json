@@ -1,0 +1,46 @@
+[
+ {
+  "photo": "tomato_seedling",
+  "suggestions": [
+   {
+    "name": "Solanum lycopersicum",
+    "probability": 0.94
+   }
+  ]
+ },
+ {
+  "photo": "blurry_leaf",
+  "suggestions": [
+   {
+    "name": "Ocimum basilicum",
+    "probability": 0.41
+   },
+   {
+    "name": "Mentha spicata",
+    "probability": 0.38
+   }
+  ]
+ },
+ {
+  "photo": "monstera",
+  "suggestions": [
+   {
+    "name": "Monstera deliciosa",
+    "probability": 0.97
+   }
+  ]
+ },
+ {
+  "photo": "onion_sprout",
+  "suggestions": [
+   {
+    "name": "Allium cepa",
+    "probability": 0.88
+   }
+  ]
+ },
+ {
+  "photo": "my_shoe",
+  "suggestions": []
+ }
+]

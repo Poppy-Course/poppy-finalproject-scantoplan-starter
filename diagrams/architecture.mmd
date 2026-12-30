@@ -1,0 +1,6 @@
+flowchart LR
+  A[You tap Scan] --> B{Consent given?}
+  B -- no --> C[Planner works as usual, offline]
+  B -- yes --> D[Camera Kit photo]
+  %% Yours: identification, the confidence check, Poppy's data, the rules engine, the answer.
+  %% Mark where a test checks the AI, and where a human does.
